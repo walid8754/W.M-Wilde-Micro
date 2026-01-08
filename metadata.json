@@ -1,0 +1,7 @@
+{
+  "name": "Copy of WiFi Scan & Connect",
+  "description": "A smart utility to scan WiFi QR codes or text credentials using your camera, extracting SSID and passwords for quick connection and management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
